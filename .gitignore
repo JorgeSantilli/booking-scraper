@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+venv37/
+env/
+.venv/
+
+# Debug files
+debug_*.html
+booking_debug.html
+booking_with_dates.html
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# XDriver cache
+xdriver-temp/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Build
+dist/
+build/
+*.egg-info/
